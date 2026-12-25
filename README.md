@@ -1,22 +1,29 @@
-# Mik-TF GitHub Page
+# Michaël Perreault (`mik-tf`)
 
-## Work
+Independent researcher in mathematics and mathematical physics, Co-Founder and Executive Director of the [Arithmoí Foundation](https://arithmoi.org/arithmoi-team), and Product Manager at ThreeFold.
 
-I work with [ThreeFold Tech](https://github.com/threefoldtech) and [ThreeFold Foundation](https://github.com/threefoldfoundation) to create a globally-distributed grid of storage, compute, and network capacity ([see ThreeFold profile](https://www.threefold.io/people/mik-perreault/)).
+- **ORCID:** [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658)
+- **Research Library:** [library.arithmoi.org](https://library.arithmoi.org)
 
-## Interests
+## Original Research
 
-Outside of coding, I am highly interested in mathematics, philosophy and music. 
+My main body of work is a series of original research papers in spectral geometry, mathematical physics, and analytic number theory. Every result is proved by combining analytic arguments with directed-rounding C99 interval arithmetic and/or Lean 4 formalization, and ships with reproducible verification code, independent Zenodo DOIs, and a plain-language companion introduction.
 
-I am working with my great friend and mathematician Jason Glowney on the book series _Arithmoí - A Study of Mathematical Cohesiveness in Physics and Metaphysics_ (see [Arithmoí profile](https://arithmoi.org/arithmoi-team)). 
+Core research areas:
 
-The first book [_Mathematical Foundations and the Singularity_](https://arithmoi.org/mathematical-foundations-and-the-singularity) is now available in different formats.
-We are currently working on the second book called [_Phenomenology and the Geometry of Light_](https://arithmoi.org/phenomenology-and-the-geometry-of-light
-).
+- **Spectral geometry and Pólya's conjecture:** Sharp eigenvalue counting bounds (Dirichlet, Neumann, Robin, and Steklov) across ellipsoids, spheroids, spherical caps, confocal elliptic annuli, Courant-sharp domains, and higher-dimensional geometries.
+- **Mathematical physics and general relativity:** Strong Cosmic Censorship in Kerr-de Sitter and Reissner-Nordström-de Sitter black holes (scalar, electromagnetic, gravitational, and coupled modes), stability of relativistic solitons (mini-boson, Proca, excited, and self-interacting boson stars, Coleman Q-balls, Soler Dirac solitons), Gross-Pitaevskii vortices, Merle-Raphael NLS blow-up, and critical Dirac-Coulomb / MIT-bag spectra.
+- **Analytic number theory and special functions:** Effective Keiper-Li criteria, Madelung lattice constants, fractional Laplacian eigenvalue ratios, and anti-Wick phase-space bounds.
 
-## GitHub Statistics
+Explore the full catalog and structure of the program on the [Arithmoí Research Map](https://library.arithmoi.org/library/map/).
 
-[![My GitHub Stats](stats/overview.svg)]()
+## Arithmoí Foundation
 
-[![My GitHub Language Stats](stats/top-langs.svg)]()
+I co-founded the [Arithmoí Foundation](https://arithmoi.org/arithmoi-team) with mathematician Jason Glowney (President) and serve as Executive Director. Alongside our open research library and educational initiatives, I help edit and review Jason's book series *Arithmoí: A Study of Mathematical Cohesiveness in Physics and Metaphysics*:
 
+- [*Mathematical Foundations and the Singularity*](https://arithmoi.org/mathematical-foundations-and-the-singularity)
+- [*Phenomenology and the Geometry of Light*](https://arithmoi.org/phenomenology-and-the-geometry-of-light) (in progress)
+
+## Product and Systems Work
+
+I am a Product Manager at [ThreeFold Tech](https://github.com/threefoldtech) and [ThreeFold Foundation](https://github.com/threefoldfoundation), working on globally distributed storage, compute, and network infrastructure.
