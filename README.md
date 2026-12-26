@@ -3,7 +3,7 @@
 Independent researcher in mathematics and mathematical physics, Co-Founder and Executive Director of the [Arithmoí Foundation](https://arithmoi.org/arithmoi-team), and Product Manager at ThreeFold.
 
 - **ORCID:** [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658)
-- **Research Library:** [library.arithmoi.org](https://library.arithmoi.org)
+- **Research Library:** [library.arithmoi.org/authors/michael-perreault](https://library.arithmoi.org/authors/michael-perreault/)
 
 ## Original Research
 
